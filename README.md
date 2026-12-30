@@ -109,3 +109,113 @@ The analysis is guided by the following questions:
 
 These questions provide the analytical direction for the SQL investigation, metric calculations, and Power BI dashboard.
 
+## 5. Dataset Overview
+
+The analysis uses the CareBridge Product Analytics Dataset, a synthetic practice dataset representing user interactions within a fictional Nigerian digital health platform.
+
+The dataset contains **10,000 event records and 27 original columns**. Each record represents an event generated through a user's interaction with the application.
+
+### Dataset Summary
+
+| Attribute | Description |
+|---|---|
+| Dataset Name | CareBridge Product Analytics Dataset |
+| Data Source | Synthetic practice dataset |
+| Total Records | 10,000 |
+| Original Columns | 27 |
+| Unique Event IDs | 10,000 |
+| Distinct Users | 1,349 |
+| Successful Events | 9,717 |
+| Unsuccessful Events | 283 |
+| Data Grain | One row represents one tracked product event |
+
+### Dataset Structure
+
+The dataset contains information about user activities, application events, acquisition channels, bookings, consultations, payments, and product engagement.
+
+The original columns are:
+
+| Category | Columns |
+|---|---|
+| Event Identification | `event_id`, `event_timestamp`, `event_date` |
+| User and Session Information | `user_id`, `session_id`, `signup_date`, `age_band` |
+| Event Details | `event_name`, `screen_name`, `feature_area`, `event_success`, `failure_reason` |
+| Device and Location | `platform`, `device_type`, `city` |
+| Acquisition and Subscription | `acquisition_channel`, `user_plan` |
+| Engagement | `session_duration_seconds`, `scroll_depth_percent` |
+| Healthcare Activities | `doctor_specialty`, `booking_id`, `consultation_id` |
+| Content Engagement | `article_category` |
+| Payment Information | `payment_method`, `amount_ngn` |
+| Notifications and Experiment | `notification_type`, `experiment_variant` |
+
+### Understanding the Data Grain
+
+The dataset is structured at the event level rather than the user level.
+
+This means that one user can generate multiple records by performing different activities within the application.
+
+For example, a user may open the application, search for a doctor, view a doctor's profile, and complete a booking. Each activity is recorded as a separate event.
+
+Therefore:
+
+- `event_id` identifies an individual event.
+- `user_id` identifies a user and can appear across multiple records.
+- `session_id` identifies a user session.
+- `booking_id` identifies a booking.
+- `consultation_id` identifies a consultation.
+
+Repeated `user_id` values are expected and should not automatically be treated as duplicate records.
+
+### Important Data Consideration
+
+Because the dataset records individual events, event counts and unique user counts represent different measurements.
+
+For example, 10,000 event records do not represent 10,000 users. The dataset contains 1,349 distinct users.
+
+This distinction is important when calculating user engagement, booking completion rates, and other product performance metrics.
+
+## 6. Data Preparation and Quality Assessment
+
+Before conducting the analysis, the CareBridge dataset was inspected to understand its structure, assess data quality, and identify potential issues that could affect the accuracy of the results.
+
+The preparation process involved reviewing the original dataset, examining records and columns, checking identifiers, assessing data consistency, and preparing the data for further analysis.
+
+### 6.1 Excel Data Inspection
+
+Microsoft Excel was used to inspect the dataset and organise the initial data assessment and compared the original Event Data sheet with the Cleaned sheet.
+
+| Quality Check | Event Data | Cleaned |
+|---|---:|---:|
+| Total Rows | 10,000 | 10,000 |
+| Unique Event IDs | 10,000 | 10,000 |
+| Distinct Users | 1,349 | 1,349 |
+| Successful Events | 9,717 | 9,717 |
+| Unsuccessful Events | 283 | 283 |
+| Number of Columns | 27 | 27 |
+
+The comparison showed that the row count and key event statistics remained consistent between the two sheets.
+
+### 6.2 Duplicate Record Assessment
+
+Duplicate checks were performed to assess whether the dataset contained repeated event identifiers or completely duplicated rows.
+
+The audit identified:
+
+- 10,000 unique event IDs.
+- Zero duplicate event IDs.
+- Zero completely duplicated rows.
+
+Repeated user IDs were not treated as duplicates because each user could generate multiple product events.
+
+### 6.3 Data Preparation Considerations
+
+The preparation process follows these principles:
+
+- Preserve the original dataset.
+- Use a separate working copy for data preparation.
+- Avoid treating repeated user IDs as duplicate records.
+- Validate date fields before performing time-based analysis.
+- Inspect missing values by column.
+- Check numeric fields for invalid or unexpected values.
+- Preserve meaningful event labels and identifiers.
+- Avoid replacing missing or inconsistent values without a justifiable reason.
