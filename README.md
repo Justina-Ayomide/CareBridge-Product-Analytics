@@ -219,3 +219,17 @@ The preparation process follows these principles:
 - Check numeric fields for invalid or unexpected values.
 - Preserve meaningful event labels and identifiers.
 - Avoid replacing missing or inconsistent values without a justifiable reason.
+
+## 7. Tools and Technologies
+
+The CareBridge Product Analytics project used a combination of spreadsheet, data transformation, database, query, and business intelligence tools to prepare, analyse, and visualise product event data.
+
+| Tool | Purpose | Application in the Project |
+|---|---|---|
+| Microsoft Excel | Spreadsheet analysis and data inspection | Used to inspect the dataset, organise records, review columns, and perform initial data quality checks. |
+| Power Query | Data cleaning and transformation | Used within the data preparation workflow to organise and transform data before analysis. |
+| MySQL | Relational database management | Used to store and manage the CareBridge dataset for SQL analysis. |
+| SQL | Data querying and analysis | Used to investigate user behaviour, calculate metrics, examine event distributions, and analyse booking and payment activities. |
+| Microsoft Power BI | Business intelligence and data visualisation | Used to develop interactive dashboards presenting product engagement and operational performance. |
+
+Each tool served a different purpose within the project, creating a workflow from raw event data to analytical insights and visual reporting.
