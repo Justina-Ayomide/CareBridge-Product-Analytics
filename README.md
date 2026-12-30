@@ -52,7 +52,7 @@ Without analysing these patterns, the product team may struggle to identify area
 
 This project addresses the problem by analysing CareBridge's event data to understand user behaviour, evaluate engagement patterns, examine booking and consultation activities, and identify operational issues that may require further investigation.
 
-## Project Objectives
+## 3. Project Objectives
 
 The main objective of this project is to analyse CareBridge product event data to understand user behaviour, evaluate product engagement, identify operational issues, and generate insights that can support data-informed product decisions.
 
@@ -77,3 +77,35 @@ The specific objectives are to:
 9. **Develop an interactive dashboard:** Use Power BI to present important metrics, trends, comparisons, and findings.
 
 10. **Generate actionable insights:** Translate the analysis into recommendations that could help the product team investigate areas for improvement.
+
+## 4. Analytical Questions
+
+The analysis is guided by the following questions:
+
+### 1. User Behaviour and Engagement
+- How many unique users interacted with the CareBridge platform?
+- Which product events occur most frequently?
+- Which platforms and devices record the highest user activity?
+- How does user activity differ across age groups, cities, and subscription plans?
+- How does user activity change over time?
+
+### 2. Acquisition Channel Performance
+- Which acquisition channels attract the highest number of users?
+- Which acquisition channels have the highest proportion of users completing bookings?
+- How does Premium subscription activity differ across acquisition channels?
+
+### 3. Booking and Consultation Performance
+- How many users complete bookings?
+- How many users complete consultations?
+- What proportion of users complete bookings and consultations?
+- How do booking completion patterns differ across acquisition channels?
+
+### 4. Operational Performance
+- How many booking cancellations occur?
+- What are the most frequently reported booking cancellation reasons?
+- How many payment failures occur?
+- What are the most common payment failure reasons?
+- Which platforms record the highest proportion of unsuccessful events?
+
+These questions provide the analytical direction for the SQL investigation, metric calculations, and Power BI dashboard.
+
