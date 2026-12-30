@@ -14,3 +14,26 @@
 12. [Project Limitations](#12-project-limitations)
 13. [Conclusion](#13-conclusion)
 14. [Project Structure and Repository Navigation](#14-project-structure-and-repository-navigation)
+
+# 1. Project Overview
+
+CareBridge is a fictional Nigerian digital health platform designed to help users access healthcare services through a digital application. The platform allows users to discover doctors, search for medical specialists, book teleconsultations, access health articles, manage health records, and subscribe to Premium services.
+
+This project focuses on analysing user behaviour, product engagement, acquisition channels, booking activities, and operational performance using a dataset containing 10,000 product event records.
+
+The analysis examines how users interact with the platform, identifies patterns in their activities, and investigates where users may drop off during important product interactions, particularly around sign-up, booking, consultation, and payment activities.
+
+The project follows an end-to-end analytical workflow, covering dataset inspection, data preparation, quality assessment, SQL analysis, metric calculation, and interactive dashboard development in Power BI.
+
+**Project Details**
+
+| Item | Description |
+|---|---|
+| Project Name | CareBridge Product Analytics |
+| Project Type | Product and User Behaviour Analytics |
+| Industry | Digital Health / HealthTech |
+| Dataset | CareBridge Product Analytics Dataset |
+| Dataset Size | 10,000 event records |
+| Primary Tools | Microsoft Excel, Power Query, MySQL, SQL, Power BI |
+| Data Source | Synthetic practice dataset |
+| Analysis Focus | User behaviour, engagement, acquisition channels, bookings, consultations, and operational performance |
