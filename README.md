@@ -714,13 +714,13 @@ The project demonstrates how data analysis can help digital health products unde
 
 Although the dataset is synthetic and has some limitations, the project provides a practical demonstration of the analytical process involved in turning raw product event data into meaningful findings and recommendations.
 
-## Project Structure and Repository Navigation
+## 14. Project Structure and Repository Navigation
 
 The CareBridge Product Analytics repository is organised to make the project files accessible and easy to navigate.
 
 The repository contains the project documentation, dataset, data preparation workbook, SQL analysis, and Power BI dashboard.
 
-### 14. Repository Structure
+###  Repository Structure
 
 ```text
 CareBridge-Product-Analytics/
