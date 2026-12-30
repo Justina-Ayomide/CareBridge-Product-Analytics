@@ -720,7 +720,7 @@ The CareBridge Product Analytics repository is organised to make the project fil
 
 The repository contains the project documentation, dataset, data preparation workbook, SQL analysis, and Power BI dashboard.
 
-### Repository Structure
+### 14. Repository Structure
 
 ```text
 CareBridge-Product-Analytics/
