@@ -37,3 +37,17 @@ The project follows an end-to-end analytical workflow, covering dataset inspecti
 | Primary Tools | Microsoft Excel, Power Query, MySQL, SQL, Power BI |
 | Data Source | Synthetic practice dataset |
 | Analysis Focus | User behaviour, engagement, acquisition channels, bookings, consultations, and operational performance |
+
+## 2. Business Problem
+
+Digital health platforms depend on user engagement to deliver value and support access to healthcare services. However, users interacting with an application do not necessarily complete meaningful activities such as signing up, booking a doctor, completing a consultation, or subscribing to premium services.
+
+CareBridge records user interactions through different product events, including application openings, doctor searches, profile views, sign-ups, booking activities, consultations, and payment attempts.
+
+Although these records provide information about how users interact with the platform, the business needs to understand whether these interactions translate into meaningful engagement and completed healthcare activities.
+
+The key challenge is identifying where users experience difficulties or drop off during important product interactions, understanding differences in engagement across user segments and acquisition channels, and identifying operational issues associated with booking cancellations and payment failures.
+
+Without analysing these patterns, the product team may struggle to identify areas requiring improvement or make informed decisions about the user experience and platform operations.
+
+This project addresses the problem by analysing CareBridge's event data to understand user behaviour, evaluate engagement patterns, examine booking and consultation activities, and identify operational issues that may require further investigation.
