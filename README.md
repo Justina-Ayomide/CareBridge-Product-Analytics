@@ -51,3 +51,29 @@ The key challenge is identifying where users experience difficulties or drop off
 Without analysing these patterns, the product team may struggle to identify areas requiring improvement or make informed decisions about the user experience and platform operations.
 
 This project addresses the problem by analysing CareBridge's event data to understand user behaviour, evaluate engagement patterns, examine booking and consultation activities, and identify operational issues that may require further investigation.
+
+## Project Objectives
+
+The main objective of this project is to analyse CareBridge product event data to understand user behaviour, evaluate product engagement, identify operational issues, and generate insights that can support data-informed product decisions.
+
+The specific objectives are to:
+
+1. **Understand the dataset:** Examine the structure, columns, event records, and relationships between the available data fields.
+
+2. **Assess data quality:** Identify missing values, duplicate records, inconsistent formats, invalid values, and potential date-related issues.
+
+3. **Prepare the data:** Organise and clean the dataset using Microsoft Excel and Power Query while preserving the integrity of the original records.
+
+4. **Analyse user behaviour:** Examine how users interact with different features and services within the CareBridge application.
+
+5. **Evaluate product engagement:** Analyse user activity across acquisition channels, platforms, cities, age groups, and subscription plans.
+
+6. **Examine booking and consultation activities:** Evaluate booking completions, consultation completions, and user-level completion rates.
+
+7. **Investigate operational issues:** Analyse booking cancellations, payment failures, failure reasons, and unsuccessful events.
+
+8. **Calculate key performance indicators:** Develop relevant metrics to measure user activity, engagement, booking performance, and operational outcomes.
+
+9. **Develop an interactive dashboard:** Use Power BI to present important metrics, trends, comparisons, and findings.
+
+10. **Generate actionable insights:** Translate the analysis into recommendations that could help the product team investigate areas for improvement.
