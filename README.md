@@ -1,2 +1,16 @@
-# CareBridge-Product-Analytics
-CareBridge is a fictional digital health platform used for this product analytics project it contains 10,000 product event records and 1,349 distinct users.. The project examines user interactions across the application to understand engagement, registration behaviour, doctor discovery, appointment booking, payment outcomes, and user acquisition. 
+## Table of Contents
+
+1. [Project Overview](#1-project-overview)
+2. [Business Problem](#2-business-problem)
+3. [Project Objectives](#3-project-objectives)
+4. [Analytical Questions](#4-analytical-questions)
+5. [Dataset Overview](#5-dataset-overview)
+6. [Data Preparation and Quality Assessment](#6-data-preparation-and-quality-assessment)
+7. [Tools and Technologies](#7-tools-and-technologies)
+8. [SQL Analysis and Methodology](#8-sql-analysis-and-methodology)
+9. [Power BI Dashboard](#9-power-bi-dashboard)
+10. [Key Findings](#10-key-findings)
+11. [Recommendations](#11-recommendations)
+12. [Project Limitations](#12-project-limitations)
+13. [Conclusion](#13-conclusion)
+14. [Project Structure and Repository Navigation](#14-project-structure-and-repository-navigation)
